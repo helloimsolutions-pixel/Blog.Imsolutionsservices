@@ -1,0 +1,497 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>IM SOLUTIONS & SERVICES</title>
+<link rel="icon" type="https://i.ibb.co/zTshwQxS/sherrylogo.jpg" href="https://i.ibb.co/zTshwQxS/sherrylogo.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body {font-family: "Lato", sans-serif}
+.mySlides {display: none}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Float four columns side by side */
+.column {
+  float: left;
+  width: 25%;
+  padding: 0 5px;
+}
+
+.row {margin: 0 -5px;}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive columns */
+@media screen and (max-width: 500px) {
+  .column {
+    width: 100%;
+    display: block;
+    margin-bottom: 10px;
+  }
+}
+
+/* Style the counter cards */
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  text-align: center;
+  background-color: #2776F5;
+  color: white;
+}
+
+.fa {font-size:20px;}
+
+.fa {
+  color: ; /* Replace with your desired color */
+}
+
+  .error {
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+  }
+</style>
+</head>
+<body>
+
+
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-blue w3-card">
+    <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right" href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+    <a href="#" class="w3-bar-item w3-button w3-hover-blue w3-padding-large"><img src="https://i.ibb.co/KxJy4CcK/logonew.jpg"Height="80"width="220"></a>
+<a href="#contact" class="w3-bar-item w3-button w3-hover-red w3-padding-large w3-hide-small">  <B> IM SOLUTIONS & SERVICES, LLC</B><BR>
+Individual & Business Tax Services <br><i class="fa fa-map-marker" style="width:20px;color:white"></i>4321 Flodden Court,Lake Ridge,VA 22192 <br><i class="fa fa-phone"> (571) 572-9150</i></a>
+  <a href="#" class="w3-bar-item w3-button w3-padding-large w3-hover-red w3-hide-small">HOME</a>
+    <a href="#ABOUT" class="w3-bar-item w3-button w3-padding-large w3-hover-red w3-hide-small">ABOUT</a>
+    <div class="w3-dropdown-hover w3-hide-small">
+      <button class="w3-padding-large w3-hover-red w3-button" title="More">SERVICES <i class="fa fa-caret-down"></i></button>     
+      <div class="w3-dropdown-content w3-bar-block w3-card-4">
+        <a href="#Tax1" class="w3-bar-item w3-hover-red w3-button">Professional Tax Services</a>
+<a href="#Tax2" class="w3-bar-item w3-hover-red w3-button">Individual Tax Preparation</a>
+<a href="#Tax3" class="w3-bar-item w3-hover-red w3-button">Business Tax Preparation</a></DIV></DIV>
+    <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hover-red w3-hide-small">CONTACT</a>
+ <a href="https://www.facebook.com/share/14T31nxxShe/?mibextid=wwXlfr"target="_blank"class="w3-padding-large w3-hover-red w3-hide-small w3-right"> <i class="fa fa-facebook-square" style="font-size:20px;color:white;"></i></a>
+<a href="https://www.instagram.com/imss_12/?igsh=aGQxZGlqdG5hN2F1&utm_source=qr#"target="_blank"class="w3-padding-large w3-hover-red w3-hide-small w3-right"> <i class="fa fa-instagram w3-hover-opacity"style="font-size:20px;color:white;"></i></a>
+<button onclick="document.getElementById('callform').style.display='block'" class="w3-bar-item w3-button w3-padding-large w3-hover-red w3-hide-small">MAKE AN APPOINTMENT</button>
+
+
+      </div>
+   </div>
+</div>
+
+<!-- Navbar on small screens (remove the onclick attribute if you want the navbar to always show on top of the content when clicking on the links) -->
+<div id="navDemo" class="w3-bar-block w3-blue w3-hide w3-hide-large w3-hide-medium w3-top" style="margin-top:80px">
+	<a href="#" class="w3-bar-item w3-button w3-padding-large w3-hover-red" onclick="myFunction()">HOME</a>
+  	<a href="#ABOUT" class="w3-bar-item w3-button w3-padding-large w3-hover-red" onclick="myFunction()">ABOUT</a>
+        <a href="#Tax1" class="w3-bar-item w3-button w3-padding-large w3-hover-red"onclick="myFunction()">PROFESSIONAL TAX SERVICES</a>
+	<a href="#Tax2" class="w3-bar-item w3-button w3-padding-large w3-hover-red"onclick="myFunction()">INDIVIDUAL TAX PREPARATION</a>
+	<a href="#Tax3" class="w3-bar-item w3-button w3-padding-large w3-hover-red"onclick="myFunction()">BUSINESS TAX PREPARATION</a>
+<button onclick="document.getElementById('callform').style.display='block'" class="w3-bar-item w3-button w3-padding-large w3-hover-red">MAKE AN APPOINTMENT</button>
+	<a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hover-red" onclick="myFunction()">CONTACT</a>
+
+      </div>
+
+<!-- Page content -->
+<div class="w3-content" style="max-width:2000px;margin-top:50px">
+
+  <!-- Automatic Slideshow Images -->
+  <div class="mySlides w3-display-container w3-center">
+    <!-- <img src="https://i.ibb.co/zWNqFZtM/FINAL.png" style="width:100%"> -->
+     <img src="https://i.ibb.co/BVsyf6kR/FINAL-1.png" style="width:100%">
+     
+    <div class="w3-display-bottommiddle w3-container w3-amber w3-blue w3-hover-yellow w3-text-white w3-hide-small w3-padding-32 "style="bottom:10%;opacity:0.7;width:100%">
+      <h2><b>Professional Tax Services</b></h2>
+      <p><b>Accurate. Reliable. Hassle-Free</b></p>    
+    </div>
+  </div>
+  <div class="mySlides w3-display-container w3-center">
+    <!-- <img src="https://i.ibb.co/zWNqFZtM/FINAL.png" style="width:100%"> -->
+     <img src="https://i.ibb.co/BVsyf6kR/FINAL-1.png" style="width:100%">
+   <div class="w3-display-bottommiddle w3-container w3-amber w3-blue w3-hover-yellow w3-text-white w3-hide-small w3-padding-32 "style="bottom:10%;opacity:0.7;width:100%">              
+<h2><b>Individual Tax Preparation</b></h2>
+      <p><b>Personalized. Accurate</b></p>    
+    </div>
+  </div>
+  <div class="mySlides w3-display-container w3-center">
+    <!-- <img src="https://i.ibb.co/zWNqFZtM/FINAL.png" style="width:100%"> -->
+     <img src="https://i.ibb.co/BVsyf6kR/FINAL-1.png" style="width:100%">
+    <div class="w3-display-bottommiddle w3-container w3-amber w3-blue w3-hover-yellow w3-text-white w3-hide-small w3-padding-32 "style="bottom:10%;opacity:0.7;width:100%">
+      <h2><b>Business Tax Preparation</b></h2>
+      <p><b>Comprehensive Support for Every Business</b></p>    
+    </div>
+  </div>
+<!-- Contact Modal -->
+<div id="callform" class="w3-modal">
+  <div class="w3-modal-content w3-animate-zoom">
+    <div class="w3-container w3-blue">
+      <span onclick="document.getElementById('callform').style.display='none'" class="w3-button w3-display-topright w3-large">x</span>
+      <h1>Contact Form</h1>
+    </div>
+    <div class="w3-container">
+      <p>Make an Appointment</p>
+      <form action="form.php" name="contactform" id="contactform">
+        <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Name"  name="name" id="name"></p>
+ 	<div class="error" id="nameError"></div>
+ 	<p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Email" name="email" id="email"></p>
+	<div class="error" id="emailError"></div>
+	<p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Phone" name="phone" id="phone"></p>
+	<div class="error" id="phoneError"></div>
+        <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="message"name="message"id="message"></p>
+	 <p><input class="w3-input w3-padding-16 w3-border" type="datetime-local" placeholder="Date and time" required name="date" id="date" value="2025-01-16T20:00"></p>
+        <p><button class="w3-button w3-blue w3-section w3-left" type="submit">SEND MESSAGE</button></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+  <!-- The Band Section -->
+
+<div class="row">
+  <div class="column">
+    <div class="card">
+      <p><i class="fa fa-user"style="font-size:40px;color:white"></i></p>
+      <h3 class="value"card=110>0</h3>
+      <p>Partners</p>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+      <p><i class="fa fa-check"style="font-size:40px;color:white"></i></p>
+      <h3 class="value"card=550>0</h3>
+      <p>Projects</p>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+      <p><i class="fa fa-smile-o"style="font-size:40px;color:white"></i></p>
+      <h3 class="value"card=990>0</h3>
+      <p>Happy Clients</p>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+      <p><i class="fa fa-coffee"style="font-size:40px;color:white"></i></p>
+      <h3 class="value"card=1200>0</h3>
+      <p>Meetings</p>
+    </div>
+  </div>
+</div>
+
+  <div class="w3-container w3-content w3-padding-87" style="max-width:1000px"id="ABOUT">
+<br><br><br><br><br>
+    <center><h3 style="color:teal"><b><i>ABOUT US</i></b></h3></center>
+
+   <i> 
+<p class="w3-justify"style="color:grey">
+
+At IM Solutions & Services, LLC, we help individuals and small businesses take control of their finances through professional, personalized tax and accounting services. Based in Lake Ridge, Virginia, we serve clients locally and across multiple states, offering expert guidance with a focus on accuracy, organization, and long-term financial success.
+
+Whether you need help during tax season or support throughout the year, we are committed to making your financial life easier with dependable, one-on-one service that puts your needs first.
+
+
+<h4 style="color:teal"><b>Why Choose IM Solutions & Services, LLC ?</b></h4>
+<p style="color:grey">
+Filing taxes or managing business finances on your own can be stressful and with today's ever-changing tax laws, even simple returns can become complicated. Software can help, but it doesn't replace the insight of a dedicated professional who understands your specific situation.
+
+At IM Solutions & Services, LLC, we stay informed about tax law changes and use our experience to help clients avoid costly mistakes, claim all eligible deductions, and make informed financial decisions. We're not just here to crunch number we're here to help you keep more of what you earn and feel confident in your financial future.
+</p>
+<br>
+<h4 style="color:teal"><b>Our Services</b></h4>
+<p style="color:grey">
+We offer a comprehensive range of tax and accounting services tailored to meet the needs of both individuals and small business owners:</p>
+<p style="color:teal"><b>Tax Preparation & Filing</b></p>
+
+<ul style="color:grey">
+<li>Individual Federal & State Income Tax Returns</li>
+<li>Multi-State Tax Returns</li>
+<li>Amended Returns & Prior-Year Filings</li>
+<li>Tax Filing for Sole Proprietors & Single-Member LLC</li>
+</ul>
+
+<p style="color:teal"><b>Small Business Services</b></p>
+<ul style="color:grey">
+<li>Monthly/Quarterly Bookkeeping</li>
+<li>Financial Statement Preparation</li>
+<li>1099 Filing & Year-End Reports</li>
+<li>Assistance with Business Startup & Structuring</li>
+<li>Profit & Loss Reporting for Self-Employed Clients</li>
+<li>Tax Planning & Support</li>
+<li> Personalized Tax Planning Strategies</li>
+<li>Guidance on Estimated Tax Payments</li>
+<li>Year-End Tax Readiness Reviews</li>
+<li>Support with IRS Correspondence (non-representation)
+Your Trusted Partner</li>
+</ul>
+<p style="color:grey">
+At IM Solutions & Services, LLC, we build long-term relationships through trust, accuracy, and exceptional service. Whether you're looking for support once a year or throughout the year, we?re here to simplify the process, reduce your stress, and help you make smarter financial decisions.
+</p></i>
+
+
+
+
+
+
+
+  <div class="w3-container w3-content w3-padding-87" style="max-width:1000px"id="Tax1">
+ <center><img src="https://i.ibb.co/JFCy1J3K/t1.png"class="w3-round w3-margin-bottom" alt="t1" style="width:100%" height="300px"></center>
+    <center><h3 style="color:teal"><b><i>PROFESSIONAL TAX SERVICES</i></b></h3></center>
+
+   <i> 
+<p style="color:grey">
+Professional Tax Services Accurate. Reliable. Hassle-Free. We provide expert tax preparation and filing for individuals and businesses. Our goal is to maximize your refunds, ensure full compliance, and save you time. Whether you're self-employed, running a company, or filing personal taxes, we offer personalized solutions tailored to your needs.
+
+</i></p>
+
+  <div class="w3-container w3-content w3-padding-87" style="max-width:1050px"id="Tax2">
+<img src="https://i.ibb.co/Qj7MQRCV/t2.png"class="w3-round w3-margin-bottom" alt="t1" style="width:100%"height="330px">
+    <center><h3 style="color:teal"><b><i>INDIVIDUAL TAX PREPARATION</i></b></h3></center>
+
+   <i> 
+<p style="color:grey">
+Individual Tax Preparation Personalized. Accurate. Stress-Free. We simplify the tax process so you can focus on what matters most. Our individual tax services include: Federal & state tax return preparation Maximizing deductions and credits Filing for employees, freelancers, and retirees Assistance with IRS notices or audits Electronic filing for faster refunds Whether your taxes are simple or complex, we ensure accuracy, compliance, and peace of mind.
+
+
+
+</i></p>
+
+
+ <div class="w3-container w3-content w3-padding-97" style="max-width:1000px"id="Tax3">
+<img src="https://i.ibb.co/21QkmkcK/t3.png"class="w3-round w3-margin-bottom" alt="t1" style="width:100%">
+    <center><h3 style="color:teal"><b><i>BUSINESS TAX PREPARATION</i></b></h3></center>
+
+   <i> 
+<p style="color:grey">
+
+Business Tax Preparation Comprehensive Support for Every Business Type From startups to established companies, we handle your business tax needs with precision. Services include: Federal, state, and local tax returns Tax planning and strategy Quarterly estimated taxes Corporate, partnership, and LLC filings Compliance with the latest tax laws Let us help you minimize liabilities and stay focused on growing your business.
+
+
+
+
+</i></p>
+
+</div>
+</div></div>
+
+
+  <center>  <div class="w3-row w3-wide w3-padding-32"style="color:teal">
+      <div class="w3-third">
+        <p>Tax Preparation</p>
+        <img src="https://i.ibb.co/2YCPkMqB/P1.jpg" class="w3-round w3-margin-bottom" alt="Tax" style="width:60%">
+      </div>
+      <div class="w3-third">
+        <p>Tax Consultation</p>
+        <img src="https://i.ibb.co/T5KrQjH/P2.jpg" class="w3-round w3-margin-bottom" alt="Tax" style="width:60%">
+      </div>
+     <div class="w3-third">
+        <p>Book keeping & Payroll</p>
+        <img src="https://i.ibb.co/qMyKLWyd/P3.jpg" class="w3-round" alt="Tax" style="width:60%">
+      </div>
+    </div>
+  </div>
+</center>
+
+
+  <!-- The Contact Section -->
+  <div class="w3-container w3-content w3-padding-64" style="max-width:800px" id="contact">
+<br><br>    
+<h2 class="w3-wide w3-center"style="color:teal">CONTACT US</h2>
+    <div class="w3-row w3-padding-32">
+      <div class="w3-col m6 w3-large w3-margin-bottom"style="color: teal">
+<br><br>
+      
+ <center><h4><B>Mailing Address:</b><h4></center>
+
+<h3><b>&nbsp;&nbsp;&nbsp;&nbsp;IM Solutions & Services, LLC</b></h3>
+ <p style="color:grey">
+<i class="fa fa-map-marker" style="width:30px;color:teal"></i> 4321 Flodden Court,Lake Ridge,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VA 22192<br>
+<i class="fa fa-envelope" style="width:30px;color:teal"> </i>  Imsolutionsservices@gmail.com<br>
+    <i class="fa fa-phone" style="width:30px;color:teal"></i> (571) 572-9150<br>
+       </p>
+<h4><B>OUR LOCAL AREA</B></h4>
+<i class="" style="width:50px;color:teal"> </i> <a href="https://www.google.com/maps/place/IM+Solutions+%26+Services/@38.6873397,-77.3391111,17z/data=!3m1!4b1!4m6!3m5!1s0x89b6579b38792afd:0xc46f6fa65acd8ed6!8m2!3d38.6873397!4d-77.3365362!16s%2Fg%2F11ls6pvtgw?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D"target="_blank"><img src="https://i.ibb.co/JjL1tJ7d/mapvirania.jpg" class="w3-image w3-greyscale-min" style="width:90%"height:60%"></a><br>
+
+</div><br>
+<hr style="height:1px;border-width:0;color:gray;background-color:teal">
+<h4 style="color: teal"><B>For inquiries:</B><br>
+ <p style="color:grey">Send us an email to imsolutionsservices@gmail.com <br> or schedule a complimentary <br>15-minutes strategy <br>session or consultation </p></h4>
+           <div class="w3-col m6"style="color:teal">
+ <div class="w3-display-topcenter w3-container w3-xlarge">
+<button onclick="document.getElementById('callform').style.display='block'" class="w3-button w3-blue w3-hover-red"><H6>MAKE AN APPOINTMENT</H6></button></div>
+
+<h4 style="color: teal"><B>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OR</B></h4><h4 style="color: orange"><b>&nbsp;&nbsp;&nbsp;&nbsp;Contact us NOW!</b>&nbsp;<a href="tel:+15715729150"><a href="tel:+15715729150"><button class="w3-button w3-hover-white w3-section w3-center" type="click"><img src="https://i.ibb.co/Dqf6By3/phone1.gif"Height="100"width="100"></button></a></p></h4></div>
+    </div>
+  </div>
+
+<!-- Contact Modal -->
+<div id="callform" class="w3-modal">
+  <div class="w3-modal-content w3-animate-zoom">
+    <div class="w3-container w3-blue">
+      <span onclick="document.getElementById('callform').style.display='none'" class="w3-button w3-display-topright w3-large">x</span>
+      <h1>Contact Form</h1>
+    </div>
+    <div class="w3-container">
+      <p>Make an Appointment</p>
+      <form action="form.php" name="contactform" id="contactform">
+        <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Name"  name="name" id="name"></p>
+	<div class="error" id="nameError"></div>
+ 	<p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Email" name="email" id="email"></p>
+<div class="error" id="emailError"></div>	
+<p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Phone" name="phone" id="phone"></p>
+<div class="error" id="phoneError"></div>   
+     <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="message"name="message"id="message"></p>
+	 <p><input class="w3-input w3-padding-16 w3-border" type="datetime-local" placeholder="Date and time" required name="date" id="date" value="2025-01-16T20:00"></p>
+        <p><button class="w3-button w3-blue w3-section w3-left" type="submit">SEND MESSAGE</button></p>
+      </form>
+    </div>
+  </div>
+</div>
+     
+  
+  
+<!-- End Page Content -->
+
+
+
+
+<!-- Footer -->
+<footer class="w3-container w3-padding-64 w3-center w3-blue w3-xlarge">
+ <a href="https://www.facebook.com/share/14T31nxxShe/?mibextid=wwXlfr"target="_blank"> <i class="fa fa-facebook-square" style="font-size:40px;color:white"></i></a>
+  <a href="https://www.instagram.com/imss_12/?igsh=aGQxZGlqdG5hN2F1&utm_source=qr#"target="_blank"> <i class="fa fa-instagram w3-hover-opacity"style="font-size:40px;color:white"></i>
+  <p class="w3-medium">Powered by <a href="https://www.imsolutionsservices.com/" target="_blank">IM Solutions & Services,LLC</a></p>
+</footer>
+
+<script>
+// Automatic Slideshow - change image every 4 seconds
+var myIndex = 0;
+carousel();
+
+function carousel() {
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+  }
+  myIndex++;
+  if (myIndex > x.length) {myIndex = 1}    
+  x[myIndex-1].style.display = "block";  
+  setTimeout(carousel, 4000);    
+}
+
+// Used to toggle the menu on small screens when clicking on the menu button
+function myFunction() {
+  var x = document.getElementById("navDemo");
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+
+// When the user clicks anywhere outside of the modal, close it
+var modal = document.getElementById('ticketModal');
+window.onclick = function(event) {
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+}
+</script>
+<script>
+const counters = document.querySelectorAll('.value');
+const speed = 100000;
+
+counters.forEach( counter => {
+   const animate = () => {
+      const value = +counter.getAttribute('card');
+      const data = +counter.innerText;
+     
+      const time = value / speed;
+     if(data < value) {
+          counter.innerText = Math.ceil(data + time);
+          setTimeout(animate, 1);
+        }else{
+          counter.innerText = value;
+        }
+     
+   }
+   
+   animate();
+});
+</script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbyor0pkBADOOpsMx34dxTeIfKgY4jk-RW052s9A4jh9Iq0l9O--V9ZQq8fNKI6dVV3x/exec'
+  const form = document.forms['contactform']
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+
+    const phone = document.getElementById("phone").value.trim();
+    const email = document.getElementById("email").value.trim();
+
+    const phoneError = document.getElementById("phoneError");
+    const emailError = document.getElementById("emailError");
+
+    // reset errors
+    phoneError.textContent = "";
+    emailError.textContent = "";
+
+    let isValid = true;
+
+    // ?? Phone validation
+    if (phone === "") {
+      phoneError.textContent = "Phone number is required";
+      isValid = false;
+    } else if (!/^[0-9]+$/.test(phone)) {
+      phoneError.textContent = "Only numbers allowed";
+      isValid = false;
+    } else if (phone.length < 10 || phone.length > 11) {
+      phoneError.textContent = "Phone number must be 10?11 digits";
+      isValid = false;
+    }
+
+    // ?? Email validation
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (email === "") {
+      emailError.textContent = "Email is required";
+      isValid = false;
+    } else if (!emailPattern.test(email)) {
+      emailError.textContent = "Enter a valid email address";
+      isValid = false;
+    }
+
+    // ? stop submit if any error
+    if (!isValid) return;
+
+    // ? submit only if everything is correct
+    fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+      .then(() => {
+        alert("Thank you! Your form is submitted successfully.");
+        window.location.reload();
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>  
